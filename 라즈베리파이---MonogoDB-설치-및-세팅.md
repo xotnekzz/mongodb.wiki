@@ -45,8 +45,27 @@ db.dropUser("<username>")
 ![User](/uploads/dd35c90ef36e9ad67969c0197f9ae97d/User.PNG)
 
 ### 2-2 MongoDB Config
-- `vim /ice/system/mongodb/config/mongodb.conf`
-![dbConfig](/uploads/42924541ddc675815aede4e6df5139ae/dbConfig.PNG)
+- `vim /test/mongodb/config/mongodb.conf`
+```javascript
+storage:
+ dbPath: /test/mongodb/data
+ 
+systemLog:
+ path: "/test/mongodb/logs/mongo.log"
+ logAppend: true
+ destination: file
+ traceAllExceptions: false
+
+processManagement:
+ fork: true
+
+net:
+ bindIp : 192.168.121.1
+ port : 27017
+
+security:
+ authorization: enabled
+```
 
 
 ### 2-3 MongoDB Log
