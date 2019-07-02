@@ -41,9 +41,6 @@ use Admin
 db.dropUser("<username>")
 ```
 
-- 계정설정 EX)
-![User](/uploads/dd35c90ef36e9ad67969c0197f9ae97d/User.PNG)
-
 ### 2-2 MongoDB Config
 - `vim /test/mongodb/config/mongodb.conf`
 ```javascript
